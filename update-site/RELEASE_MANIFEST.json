@@ -1,0 +1,32 @@
+{
+    "schema_version":  1,
+    "product":  {
+                    "name":  "CargoShorts",
+                    "version":  "7.0.18",
+                    "bundle_id":  "com.cargoshorts.knime",
+                    "feature_id":  "com.cargoshorts.knime.feature",
+                    "bundle_version":  "1.0.0.v20261215231532",
+                    "bundle_vendor":  "fromdablockjenny9@proton.me"
+                },
+    "signing":  {
+                    "certificate_sha256":  "E1:5F:E2:CD:9B:F7:0D:A6:5F:C8:C7:B4:9B:1F:24:EB:66:91:FA:7A:9F:73:B1:E3:3F:89:67:F7:8E:8D:97:4E"
+                },
+    "artifacts":  {
+                      "plugin":  {
+                                     "path":  "plugins/com.cargoshorts.knime_1.0.0.v20261215231532.jar",
+                                     "sha256":  "7b3c78c60d69be8db55ff8cda0b58bce13f4bf9e2d0c0cade3d18534e2691f14"
+                                 },
+                      "feature":  {
+                                      "path":  "features/com.cargoshorts.knime.feature_1.0.0.v20261215231532.jar",
+                                      "sha256":  "f561a5e7e67921cf14db5e1e66c8f6b123be64226afeb7eb059e1102a381f785"
+                                  },
+                      "metadata":  {
+                                       "path":  "content.jar",
+                                       "sha256":  "89fda06eddd4377a675e1b1176345f33264aec04902f52b80850539eb438475a"
+                                   },
+                      "artifact_repository":  {
+                                                  "path":  "artifacts.jar",
+                                                  "sha256":  "5471b901036f4b74e0db69784297b8c92795909bfb68e68425f4845186c4b3b7"
+                                              }
+                  }
+}
